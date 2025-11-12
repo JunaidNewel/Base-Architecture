@@ -1,0 +1,51 @@
+{
+  "name": "finra-revamp",
+  "version": "0.0.1",
+  "private": false,
+  "scripts": {
+    "build": "turbo build",
+    "dev": "turbo dev",
+    "lint": "turbo lint",
+    "format": "prettier --write \"**/*.{ts,tsx,md}\""
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/handlebars": "^4.1.0",
+    "@types/js-cookie": "^3.0.6",
+    "@types/lodash": "^4.17.17",
+    "@types/multer": "^1.4.12",
+    "@types/nodemailer": "^7.0.1",
+    "@workspace/eslint-config": "workspace:*",
+    "@workspace/typescript-config": "workspace:*",
+    "prettier": "^3.2.5",
+    "turbo": "^2.3.0",
+    "typescript": "5.5.4"
+  },
+  "packageManager": "pnpm@9.12.3",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@nestjs/axios": "^4.0.1",
+    "@nestjs/mapped-types": "*",
+    "@nestjs/serve-static": "^5.0.3",
+    "@tanstack/react-table": "^8.20.6",
+    "@types/cookie": "^1.0.0",
+    "@types/yup": "^0.32.0",
+    "axios": "^1.11.0",
+    "clsx": "^2.1.1",
+    "cookie": "^1.0.2",
+    "dayjs": "^1.11.18",
+    "formik": "^2.4.6",
+    "framer-motion": "^12.16.0",
+    "handlebars": "^4.7.8",
+    "js-cookie": "^3.0.5",
+    "lodash": "^4.17.21",
+    "nodemailer": "^7.0.6",
+    "react-select": "^5.10.1",
+    "react-toastify": "^11.0.5",
+    "ua-parser-js": "^2.0.3",
+    "xlsx": "^0.18.5",
+    "yup": "^1.6.1"
+  }
+}
